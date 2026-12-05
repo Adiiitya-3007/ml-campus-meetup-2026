@@ -22,8 +22,11 @@ export function Hero() {
             id="event-title"
             className="animate-rise max-w-4xl font-heading text-4xl font-bold leading-tight tracking-tight text-balance md:text-6xl lg:text-7xl [animation-delay:80ms]"
           >
-            AI &amp; Machine Learning <span className="text-primary">Campus Meetup</span> 2026
+            Sanjivani AIML <span className="text-primary">Campus Meetup</span> 2026
           </h1>
+          <p className="animate-rise font-heading text-xl font-semibold text-primary md:text-2xl [animation-delay:120ms]">
+            open to all Sanjivani University students
+          </p>
           <p className="animate-rise max-w-2xl text-lg leading-relaxed text-muted-foreground text-pretty [animation-delay:160ms]">
             For AIML and engineering students interested in practical AI tools and hands-on
             projects.
