@@ -6,8 +6,8 @@ const links = [
 
 export function SiteHeader() {
   return (
-    <header className="sticky top-0 z-20 border-b bg-background/90 backdrop-blur">
-      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 px-6 py-4">
+    <header className="sticky top-0 z-20 border-b bg-background/90 px-6 backdrop-blur">
+      <div className="mx-auto flex max-w-6xl items-center justify-between gap-4 py-4">
         <a
           href="#top"
           className="flex items-center gap-2 font-heading text-base font-semibold tracking-tight"
